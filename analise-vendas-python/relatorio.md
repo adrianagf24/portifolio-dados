@@ -21,7 +21,7 @@ Abaixo está o gráfico do faturamento por mês:
 
 ![Faturamento Mensal](imagens/faturamento_mensal.png)
 
-Observamos que [adicione suas observações aqui, ex: “janeiro teve maior faturamento por causa de promoções”].
+
 
 ## Conclusão
 O projeto permite identificar padrões de vendas e sazonalidade, sendo útil para decisões estratégicas.
