@@ -9,14 +9,15 @@ Bem-vindo ao meu portfólio! Aqui você encontrará projetos desenvolvidos com f
 ### 1. Análise de Vendas com Python
 - **Ferramentas:** Pandas, Matplotlib
 - **Objetivo:** Identificar os produtos mais vendidos e sazonalidade
-- 📄 [Código](analise-dados/vendas.py) | 📊 [Relatório](powerbi/vendas.pbix)
+- 📄 [Código](analise-vendas-python/src/analise_vendas.py) | 📊 [Relatório](analise-vendas-python/relatorio.md) | 📸 [Imagem](analise-vendas-python/imagens/faturamento_mensal.png)
 
 ### 2. Dashboard de Ocupação Hospitalar
 - **Ferramentas:** Power BI, SQL
 - **Descrição:** Indicadores de ocupação por especialidade
-- 📸 [Imagem](powerbi/dashboard.png)
+- 📸 [Imagem](dashboard-ocupacao-hospitalar/imagens/dashboard.png)
 
 *(novos projetos serão adicionados conforme evolução dos estudos)*
+
 
 ---
 
